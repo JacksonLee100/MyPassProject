@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC -shared  -o libMyPass.so CMakeFiles/MyPass.dir/MyPass.cpp.o   -L/usr/lib/llvm-18/lib 

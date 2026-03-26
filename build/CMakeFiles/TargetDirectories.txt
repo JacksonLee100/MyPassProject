@@ -1,0 +1,7 @@
+/home/lz56786/Documents/MyPassProject/build/CMakeFiles/intrinsics_gen.dir
+/home/lz56786/Documents/MyPassProject/build/CMakeFiles/omp_gen.dir
+/home/lz56786/Documents/MyPassProject/build/CMakeFiles/acc_gen.dir
+/home/lz56786/Documents/MyPassProject/build/CMakeFiles/RISCVTargetParserTableGen.dir
+/home/lz56786/Documents/MyPassProject/build/CMakeFiles/MyPass.dir
+/home/lz56786/Documents/MyPassProject/build/CMakeFiles/edit_cache.dir
+/home/lz56786/Documents/MyPassProject/build/CMakeFiles/rebuild_cache.dir
